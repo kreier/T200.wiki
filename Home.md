@@ -10,6 +10,8 @@ The bluetooth module HC-05 (as well as HC-06) are only Bluetooth 2.0 but to work
 
 All materials were ordered at [CỬA HÀNG IC ĐÂY RỒI](https://icdayroi.com/). This is the list:
 
+1. [Khung Xe Robot](https://icdayroi.com/khung-xe-robot) 68.000₫
+2. [Kít RF thu phát Wifi BLE ESP32](https://icdayroi.com/kit-rf-thu-phat-wifi-ble-esp32-nodemcu-luanode32) 180.000₫
 1. [Arduino UNO R3 DIP](https://icdayroi.com/arduino-uno-r3-dip) 110.000₫
 2. [Khung Xe Robot](https://icdayroi.com/khung-xe-robot) 68.000₫
 3. [Shield L293D motor arduino](https://icdayroi.com/shield-l293d-motor-arduino) 34.000₫
@@ -18,6 +20,8 @@ All materials were ordered at [CỬA HÀNG IC ĐÂY RỒI](https://icdayroi.com/
 6. Three female-male jumper wire to connect the bluetooth module to the Arduino (+3.3V, GND, RX)
 7. So in general: some [jumper wires](https://icdayroi.com/bo-day-cam-test-board-65-soi) 19.000₫
 8. Maybe [a breadboard](https://icdayroi.com/testboard-mini-syb-170) to connect 5.000₫
+
+This sums up to 246.000₫ or 10.60 USD.
 
 ## Building steps
 
