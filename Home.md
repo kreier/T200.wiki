@@ -12,7 +12,10 @@ All materials were ordered at [CỬA HÀNG IC ĐÂY RỒI](https://icdayroi.com/
 
 1. [Khung Xe Robot](https://icdayroi.com/khung-xe-robot) 68.000₫
 2. [Kít RF thu phát Wifi BLE ESP32](https://icdayroi.com/kit-rf-thu-phat-wifi-ble-esp32-nodemcu-luanode32) 180.000₫
-3. [Mạch điều khiển động cơ DC DRV8833](https://icdayroi.com/mach-dieu-khien-dong-co-dc-drv8833) 20.000₫
+3. [Mạch điều khiển động cơ DC DRV8833](https://icdayroi.com/mach-dieu-khien-dong-co-dc-drv8833) 20.000₫ motor driver
+4. [Đế test board, bread board 85x55mm](https://icdayroi.com/de-test-board-bread-board-85x55mm) 15.000₫
+5. [jumper wires](https://icdayroi.com/bo-day-cam-test-board-65-soi) 19.000₫
+
 1. [Arduino UNO R3 DIP](https://icdayroi.com/arduino-uno-r3-dip) 110.000₫
 2. [Khung Xe Robot](https://icdayroi.com/khung-xe-robot) 68.000₫
 3. [Shield L293D motor arduino](https://icdayroi.com/shield-l293d-motor-arduino) 34.000₫
@@ -22,7 +25,7 @@ All materials were ordered at [CỬA HÀNG IC ĐÂY RỒI](https://icdayroi.com/
 7. So in general: some [jumper wires](https://icdayroi.com/bo-day-cam-test-board-65-soi) 19.000₫
 8. Maybe [a breadboard](https://icdayroi.com/testboard-mini-syb-170) to connect 5.000₫
 
-This sums up to 268.000₫ or 10.60 USD.
+This sums up to 302.000₫ or $13 USD.
 
 ## Building steps
 
