@@ -16,6 +16,20 @@ All materials were ordered at [CỬA HÀNG IC ĐÂY RỒI](https://icdayroi.com/
 4. [Đế test board, bread board 85x55mm](https://icdayroi.com/de-test-board-bread-board-85x55mm) 15.000₫
 5. [jumper wires](https://icdayroi.com/bo-day-cam-test-board-65-soi) 19.000₫
 
+This sums up to 302.000₫ or $13 USD. You might add a LiIon battery pack, switch and voltage display:
+
+6. [Pin Cell 18650 4200mAh 3.7V](https://icdayroi.com/pin-cell-18650-4200mah-3-7v) 35.000 ₫
+7. [Hộp đế pin 18650 loại 2 cell](https://icdayroi.com/dong-ho-do-von-volt-3-5-30v) 22.000 ₫
+8. [Công tắc E-TEN1021](https://icdayroi.com/cong-tac-e-ten1021) 9.000 ₫
+9. [Đồng hồ đo Vôn (Volt) 3.5-30V](https://icdayroi.com/dong-ho-do-von-volt-3-5-30v) 22.000 ₫
+
+template
+
+6. []() ₫
+6. []() ₫
+
+old list
+
 1. [Arduino UNO R3 DIP](https://icdayroi.com/arduino-uno-r3-dip) 110.000₫
 2. [Khung Xe Robot](https://icdayroi.com/khung-xe-robot) 68.000₫
 3. [Shield L293D motor arduino](https://icdayroi.com/shield-l293d-motor-arduino) 34.000₫
